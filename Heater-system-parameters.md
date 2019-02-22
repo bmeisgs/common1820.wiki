@@ -2,39 +2,39 @@
 
 ## Water pump
 
-dev.waterPump.getSpeed() -> float currentSpeedInM3perS
-dev.waterPump.getState() -> bool true:operating;false:stopped
-dev.waterPump.setSpeed(float newTargetSpeed) -> null
-dev.waterPump.setState(bool newState) -> null
+- dev.waterPump.getSpeed() -> float currentSpeedInM3perS
+- dev.waterPump.getState() -> bool true:operating;false:stopped
+- dev.waterPump.setSpeed(float newTargetSpeed) -> null
+- dev.waterPump.setState(bool newState) -> null
 
 ## Gas intake valve
 
-dev.gasValve.getAperture() -> int 0(shut off)-100(completely open)
-dev.gasValve.setAperture(int newAperture) -> null
+- dev.gasValve.getAperture() -> int 0(shut off)-100(completely open)
+- dev.gasValve.setAperture(int newAperture) -> null
 
 ## Air intake fan
 
-dev.airFan.getRPM() -> int currentRPM
-dev.airFan.setRPM(int targetRPM) -> null, targetRPM between 0(turn off)-2000(max RPM)
+- dev.airFan.getRPM() -> int currentRPM
+- dev.airFan.setRPM(int targetRPM) -> null, targetRPM between 0(turn off)-2000(max RPM)
 
 ## Spark igniter
 
-dev.sparkIgniter.ignite() -> null, produces one spark
+- dev.sparkIgniter.ignite() -> null, produces one spark
 
 # Additional sensors and inputs
 
 ## Thermostat input
 
-dev.thermostat.shouldOperate() -> bool true:shouldheat;false:shouldnotheat
+- dev.thermostat.shouldOperate() -> bool true:shouldheat;false:shouldnotheat
 
 ## Water state
 
-dev.waterSensor.getPressure() -> float bars (pressure in bars, usually around 1.5-2.0)
-dev.waterSensor.getTemp() -> int degrees (in degrees celsius, like 55)
+- dev.waterSensor.getPressure() -> float bars (pressure in bars, usually around 1.5-2.0)
+- dev.waterSensor.getTemp() -> int degrees (in degrees celsius, like 55)
 
 ## Flame
 
-dev.flameSensor.getTemp() -> int degrees (in degrees celsius, like 800)
+- dev.flameSensor.getTemp() -> int degrees (in degrees celsius, like 800)
 
 # Parameters
 
