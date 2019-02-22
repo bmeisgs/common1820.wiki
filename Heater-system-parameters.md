@@ -69,6 +69,7 @@ NB: all range parameters mean relative range, so a setting of 5 means from targe
 
 # System states and global values
 
+- int currentErrorState: if not 0, then an error number. If the system is in an error state, it cannot operate any longer and requires restart.
 - bool shouldHeat: controlled by the thermostat
 - bool shouldIgnite: if it's in ignition state
 - bool shouldBurn: if it should burn the gas lights
