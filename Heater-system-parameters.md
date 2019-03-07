@@ -69,11 +69,18 @@ NB: all range parameters mean relative range, so a setting of 5 means from targe
 
 # System states and global values
 
-- int currentErrorState: if not 0, then an error number. If the system is in an error state, it cannot operate any longer and requires restart.
-- bool shouldHeat: controlled by the thermostat
-- bool shouldIgnite: if it's in ignition state
-- bool shouldBurn: if it should burn the gas lights
-- bool shouldTakeInAir: if it needs to operate the air intake
-- bool shouldCirculateWater: if it needs to operate the pump
-- int currentTargetGasHeat: what temperature should the flame be in
-- int currentTargetWaterSpeed: what speed the water should circulate
+- current: the current system component flags
+  - current.heat: bool
+  - current.ignite: bool
+  - current.burn: bool
+  - current.air: bool
+  - current.water: bool
+- target: the target (transition) system component flags
+  - target.heat: bool
+  - target.ignite: bool
+  - target.burn: bool
+  - target.air: bool
+  - target.water: bool
+- int errorState: if not 0, then an error number. If the system is in an error state, it cannot operate any longer and requires restart.
+- int targetGasHeat: what temperature should the flame be in
+- int targetWaterSpeed: what speed the water should circulate
